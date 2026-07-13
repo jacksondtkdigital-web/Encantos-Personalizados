@@ -1,0 +1,859 @@
+/* ===========================
+   ENCANTO PERSONALIZADOS
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:#FFF7FA;
+
+    color:#444;
+
+    overflow-x:hidden;
+
+}
+
+/* Barra de rolagem */
+
+::-webkit-scrollbar{
+
+width:10px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#E9A6C3;
+
+border-radius:30px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:white;
+
+}
+
+/* HEADER */
+
+header{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+background:white;
+
+padding:18px 8%;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+
+z-index:999;
+
+}
+
+.logo h2{
+
+color:#d96d9d;
+
+font-size:30px;
+
+font-weight:700;
+
+}
+
+nav{
+
+display:flex;
+
+gap:35px;
+
+}
+
+nav a{
+
+text-decoration:none;
+
+color:#555;
+
+font-weight:600;
+
+transition:.3s;
+
+}
+
+nav a:hover{
+
+color:#d96d9d;
+
+}
+
+/* HERO */
+
+.hero{
+
+padding:150px 8% 80px;
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+align-items:center;
+
+gap:60px;
+
+}
+
+.hero h1{
+
+font-size:58px;
+
+line-height:1.2;
+
+color:#c75b8f;
+
+margin-bottom:25px;
+
+}
+
+.hero p{
+
+font-size:20px;
+
+line-height:34px;
+
+margin-bottom:35px;
+
+}
+
+.hero img{
+
+width:100%;
+
+border-radius:30px;
+
+box-shadow:0 25px 60px rgba(0,0,0,.15);
+
+transition:.4s;
+
+}
+
+.hero img:hover{
+
+transform:scale(1.03);
+
+}
+
+.btn{
+
+display:inline-block;
+
+padding:18px 40px;
+
+background:#E78DB7;
+
+color:white;
+
+text-decoration:none;
+
+border-radius:50px;
+
+font-weight:600;
+
+font-size:18px;
+
+transition:.3s;
+
+}
+
+.btn:hover{
+
+background:#c75b8f;
+
+transform:translateY(-4px);
+
+box-shadow:0 12px 25px rgba(0,0,0,.15);
+
+}
+/* ===========================
+   PRODUTOS
+=========================== */
+
+#produtos{
+
+padding:90px 8%;
+
+}
+
+#produtos h2{
+
+text-align:center;
+
+font-size:42px;
+
+margin-bottom:60px;
+
+color:#c75b8f;
+
+}
+
+.cards{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+gap:35px;
+
+}
+
+.card{
+
+background:white;
+
+border-radius:25px;
+
+overflow:hidden;
+
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+transition:.35s;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:0 20px 45px rgba(0,0,0,.18);
+
+}
+
+.card img{
+
+width:100%;
+
+height:250px;
+
+object-fit:cover;
+
+transition:.4s;
+
+}
+
+.card:hover img{
+
+transform:scale(1.06);
+
+}
+
+.card h3{
+
+font-size:24px;
+
+margin:25px 25px 10px;
+
+color:#d96d9d;
+
+}
+
+.card p{
+
+margin:0 25px 25px;
+
+line-height:28px;
+
+color:#666;
+
+}
+
+.card a{
+
+display:block;
+
+margin:0 25px 25px;
+
+padding:15px;
+
+text-align:center;
+
+background:#E78DB7;
+
+color:white;
+
+text-decoration:none;
+
+border-radius:40px;
+
+font-weight:600;
+
+transition:.3s;
+
+}
+
+.card a:hover{
+
+background:#c75b8f;
+
+}
+
+/* ===========================
+   SOBRE
+=========================== */
+
+#sobre{
+
+padding:90px 10%;
+
+text-align:center;
+
+}
+
+#sobre h2{
+
+font-size:42px;
+
+color:#c75b8f;
+
+margin-bottom:30px;
+
+}
+
+#sobre p{
+
+max-width:900px;
+
+margin:auto;
+
+font-size:19px;
+
+line-height:34px;
+
+}
+
+/* ===========================
+   VANTAGENS
+=========================== */
+
+.vantagens{
+
+padding:90px 8%;
+
+background:white;
+
+}
+
+.vantagens h2{
+
+text-align:center;
+
+font-size:42px;
+
+margin-bottom:60px;
+
+color:#c75b8f;
+
+}
+
+.vantagens-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+gap:30px;
+
+}
+
+.vantagem{
+
+background:#FFF7FA;
+
+padding:40px;
+
+border-radius:20px;
+
+text-align:center;
+
+transition:.3s;
+
+}
+
+.vantagem:hover{
+
+transform:translateY(-8px);
+
+}
+
+.vantagem i{
+
+font-size:45px;
+
+color:#E78DB7;
+
+margin-bottom:20px;
+
+}
+
+.vantagem h3{
+
+margin-bottom:15px;
+
+color:#c75b8f;
+
+}
+
+.vantagem p{
+
+line-height:28px;
+
+}
+/* ===========================
+   COMO FUNCIONA
+=========================== */
+
+.como-funciona{
+    padding:90px 8%;
+    background:#fff;
+}
+
+.como-funciona h2{
+    text-align:center;
+    color:#c75b8f;
+    font-size:42px;
+    margin-bottom:60px;
+}
+
+.passos{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:40px;
+}
+
+.passos div{
+    width:260px;
+    background:#FFF7FA;
+    padding:40px;
+    border-radius:25px;
+    text-align:center;
+    transition:.3s;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.passos div:hover{
+    transform:translateY(-10px);
+}
+
+.passos span{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    width:70px;
+    height:70px;
+    margin:auto;
+    margin-bottom:25px;
+    border-radius:50%;
+    background:#E78DB7;
+    color:white;
+    font-size:28px;
+    font-weight:bold;
+}
+
+.passos h3{
+    color:#c75b8f;
+}
+
+/* ===========================
+   GALERIA
+=========================== */
+
+.galeria{
+    padding:90px 8%;
+}
+
+.galeria h2{
+    text-align:center;
+    color:#c75b8f;
+    font-size:42px;
+    margin-bottom:60px;
+}
+
+.galeria-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.galeria-grid img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+    border-radius:20px;
+    cursor:pointer;
+    transition:.4s;
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+}
+
+.galeria-grid img:hover{
+    transform:scale(1.05);
+}
+
+/* ===========================
+   DEPOIMENTOS
+=========================== */
+
+#depoimentos{
+    padding:90px 8%;
+    background:white;
+}
+
+#depoimentos h2{
+    text-align:center;
+    color:#c75b8f;
+    font-size:42px;
+    margin-bottom:60px;
+}
+
+.depoimentos{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.depoimento{
+    background:#FFF7FA;
+    padding:35px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.depoimento:hover{
+    transform:translateY(-8px);
+}
+
+.depoimento p{
+    margin:20px 0;
+    line-height:30px;
+}
+
+.depoimento strong{
+    color:#d96d9d;
+}
+
+/* ===========================
+   FAQ
+=========================== */
+
+.faq{
+    padding:90px 8%;
+}
+
+.faq h2{
+    text-align:center;
+    color:#c75b8f;
+    margin-bottom:50px;
+    font-size:42px;
+}
+
+.pergunta{
+    max-width:900px;
+    margin:25px auto;
+    background:white;
+    padding:30px;
+    border-radius:18px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.pergunta h3{
+    color:#d96d9d;
+    margin-bottom:10px;
+}
+
+.pergunta p{
+    line-height:28px;
+}
+
+/* ===========================
+   CONTATO
+=========================== */
+
+#contato{
+    padding:90px 8%;
+    text-align:center;
+    background:#FFF7FA;
+}
+
+#contato h2{
+    color:#c75b8f;
+    font-size:42px;
+    margin-bottom:30px;
+}
+
+#contato p{
+    font-size:18px;
+    margin:15px 0;
+}
+
+.botao-contato{
+    display:inline-block;
+    margin-top:35px;
+    background:#25D366;
+    color:white;
+    text-decoration:none;
+    padding:18px 40px;
+    border-radius:50px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.botao-contato:hover{
+    transform:scale(1.05);
+}
+/* ===========================
+   RODAPÉ
+=========================== */
+
+footer{
+    background:#c75b8f;
+    color:#fff;
+    padding:60px 8%;
+    text-align:center;
+}
+
+.footer-content h2{
+    font-size:34px;
+    margin-bottom:15px;
+}
+
+.footer-content p{
+    line-height:28px;
+    opacity:.95;
+}
+
+.social{
+    margin:30px 0;
+}
+
+.social a{
+    width:55px;
+    height:55px;
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+    margin:0 10px;
+    background:white;
+    color:#c75b8f;
+    border-radius:50%;
+    font-size:24px;
+    transition:.3s;
+    text-decoration:none;
+}
+
+.social a:hover{
+    transform:translateY(-8px);
+    background:#FFD9EA;
+}
+
+.copy{
+    margin-top:20px;
+    font-size:14px;
+}
+
+/* ===========================
+   WHATSAPP
+=========================== */
+
+.whatsapp{
+    position:fixed;
+    right:25px;
+    bottom:25px;
+    width:65px;
+    height:65px;
+    border-radius:50%;
+    background:#25D366;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:34px;
+    text-decoration:none;
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+    z-index:9999;
+    transition:.3s;
+}
+
+.whatsapp:hover{
+    transform:scale(1.12);
+}
+
+/* ===========================
+   BOTÃO TOPO
+=========================== */
+
+#topo{
+    position:fixed;
+    left:25px;
+    bottom:25px;
+    width:55px;
+    height:55px;
+    border:none;
+    border-radius:50%;
+    background:#E78DB7;
+    color:white;
+    font-size:22px;
+    cursor:pointer;
+    display:none;
+    transition:.3s;
+    z-index:999;
+}
+
+#topo:hover{
+    background:#c75b8f;
+}
+
+/* ===========================
+   RESPONSIVO
+=========================== */
+
+@media(max-width:1000px){
+
+.hero{
+    grid-template-columns:1fr;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:42px;
+}
+
+header{
+    flex-direction:column;
+    gap:20px;
+}
+
+nav{
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+}
+
+@media(max-width:700px){
+
+.hero{
+    padding-top:170px;
+}
+
+.hero h1{
+    font-size:34px;
+}
+
+.hero p{
+    font-size:17px;
+    line-height:30px;
+}
+
+#produtos h2,
+#sobre h2,
+.vantagens h2,
+.como-funciona h2,
+.galeria h2,
+#depoimentos h2,
+.faq h2,
+#contato h2{
+
+font-size:30px;
+
+}
+
+.cards{
+
+grid-template-columns:1fr;
+
+}
+
+.galeria-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.depoimentos{
+
+grid-template-columns:1fr;
+
+}
+
+.passos{
+
+flex-direction:column;
+align-items:center;
+
+}
+
+.whatsapp{
+
+width:60px;
+height:60px;
+
+}
+
+}
+
+/* ===========================
+   ANIMAÇÕES
+=========================== */
+
+.hero,
+.card,
+.vantagem,
+.passos div,
+.depoimento,
+.pergunta{
+
+animation:fadeUp .8s ease;
+
+}
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+transform:translateY(40px);
+
+}
+
+to{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}
